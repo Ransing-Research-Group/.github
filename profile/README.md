@@ -1,6 +1,6 @@
 # Computational engineering and industrial AI
 
-**[Dr Rajesh S. Ransing FICME](https://www.swansea.ac.uk/staff/r.s.ransing/)** · Associate Professor in Mechanical Engineering, Swansea University · [ORCID](https://orcid.org/0000-0003-4848-4545)
+**[Dr Rajesh S. Ransing FICME](https://www.swansea.ac.uk/staff/r.s.ransing/)** · Associate Professor in Mechanical Engineering, Swansea University · [ORCID](https://orcid.org/0000-0003-4848-4545) · [Academic CV (PDF)](https://github.com/Ransing-Research-Group/.github/blob/main/profile/Ransing-Academic-CV-Dec26.pdf)
 
 The Ransing Research Group studies how reliably models predict the effects of design and process changes. It combines computational mechanics, scientific machine learning and experimental evidence to guide engineering decisions.
 

@@ -1,3 +1,5 @@
+![Ransing Research Group · Thermofluids, manufacturing and biomechanics](./Ransing-Research-Group-v2.png)
+
 # Computational engineering and industrial AI
 
 **[Dr Rajesh S. Ransing FICME](https://www.swansea.ac.uk/staff/r.s.ransing/)** · Associate Professor in Mechanical Engineering, Swansea University · [ORCID](https://orcid.org/0000-0003-4848-4545) · [Academic CV (PDF)](https://github.com/Ransing-Research-Group/.github/blob/main/profile/Ransing-Academic-CV-Dec26.pdf)
@@ -12,7 +14,7 @@ Dr Ransing is a Fellow of the [Institute of Cast Metals Engineers](https://www.i
 
 ## Research themes
 
-### Computational mechanics and thermal-fluid engineering
+### Thermofluids
 
 **CO₂ heat pumps.** The group investigates how heating supersonic CO₂ affects shock formation and pressure recovery in ejectors.
 
@@ -31,9 +33,7 @@ The group seeks [industrial and academic partners](mailto:r.s.ransing@swansea.ac
 
 **Molecular dynamics.** In their [2008 Wiley book](https://doi.org/10.1002/9780470697382), **Peter Dyson**, Rajesh Ransing and colleagues examined how molecular interactions affect [fluid velocity near walls](https://catalogimages.wiley.com/images/db/pdf/047075124X.C04.pdf). **[Farzaneh Hafezi](https://cronfa.swan.ac.uk/Record/cronfa42753)** and colleagues later modelled [fluid–solid interactions](https://doi.org/10.1016/j.apm.2013.04.013) and calculated [drag on nanocylinders](https://doi.org/10.1002/nme.5489).
 
-### Scientific machine learning
-
-The group tests how well **particle-based deep learning** predicts flow in geometries excluded from training.
+**Particle-based deep learning.** The group tests how well graph neural networks predict flow in geometries excluded from training.
 
 **Philip Pe** and Rajesh Ransing developed the Particle Trickle Release algorithm to prescribe inlet velocity in a graph neural network simulator. At fixed inflow, replacing a continuous wall with a wall of particles reduced the predicted near-wall velocity.
 
@@ -46,9 +46,9 @@ The group tests how well **particle-based deep learning** predicts flow in geome
 
 </details>
 
-### Industrial AI and manufacturing optimisation
+### Manufacturing
 
-Casting defects can recur even when every recorded setting is within tolerance. Engineers use **7Epsilon** to identify interactions between settings and plan production trials.
+**7Epsilon and process optimisation.** Casting defects can recur even when every recorded setting is within tolerance. Engineers use 7Epsilon to identify interactions between settings and plan production trials.
 
 **Meghana Ransing** and Rajesh Ransing [reported fewer defective castings](https://cronfa.swan.ac.uk/Record/cronfa24537) after an investment casting foundry used 7Epsilon to select alloy composition ranges for a trial to reduce shrinkage.
 
@@ -65,6 +65,17 @@ Dr Ransing’s papers in the *Journal of Intelligent Manufacturing* span 31 year
 - Batbooti, R. S. and Ransing, R. S. (2023). [A novel imputation based predictive algorithm for reducing common cause variation from small and mixed datasets with missing values](https://doi.org/10.1016/j.cie.2023.109230). *Computers & Industrial Engineering*, **179**, 109230. [Open access](https://cronfa.swansea.ac.uk/Record/cronfa63117)
 - Al-Ebrahim, M. A. and Ransing, R. S. (2026). [A scalable random forest (SRF) approach for non-linear predictive modelling using small manufacturing datasets](https://doi.org/10.1007/s10845-026-02834-2). *Journal of Intelligent Manufacturing*. Published online 1 June 2026. [Open access](https://cronfa.swansea.ac.uk/Record/cronfa71470)
 - Pe, P., Ransing, M., Parkhi, A., Kanakana-Katumba, G. and Ransing, R. S. (2026). [GPT-4o assisted generation of PFMEA process step & process work element functions](https://doi.org/10.1063/5.0323229). *AIP Conference Proceedings*, **3416**(1), 080002. [ICSSM 2024, Cape Town, South Africa](https://icssmconf.com/wp-content/uploads/2025/02/ICSSM-2024-Programme-Abstract-Book-np.pdf#page=53)
+
+</details>
+
+### Biomechanics
+
+**Passive prosthetic foot design.** [**Ben Morgan**](https://cronfa.swan.ac.uk/Record/cronfa62297) developed an experimental prosthetic foot with interchangeable springs. Dr Ransing aims to resume work with Morgan to investigate how foot stiffness affects loading as people start and stop walking.
+
+<details>
+<summary>Earlier work on gait and prosthetic foot design</summary>
+
+**[Pooya Mahmoodi](https://doi.org/10.1177/0954406216643110)** studied foot roll-over and ground reaction forces. **[William Charles](https://cronfa.swan.ac.uk/Record/cronfa31527)**, Mahmoodi and colleagues examined the stability of bipedal walking. **[Turki Al Qalmas](https://www.swansea.ac.uk/press-office/news-events/news/2022/09/experts-share-high-tech-ideas-for-improving-experiences-of-amputees.php)** analysed gait loads and optimised stiffness in simulations.
 
 </details>
 
@@ -109,17 +120,7 @@ Dr Ransing is Chairman of [p-matrix Ltd](https://www.p-matrix.co.uk/). The compa
 | --- | --- |
 | **Liquid sloshing** · Extend Pe’s particle simulator to test whether controlling tank acceleration through reinforcement learning reduces sloshing. | Wave heights and wall pressures at fill levels excluded from training, with conventional control as a baseline. |
 | **Molecular dynamics** · Test whether a graph network trained on interatomic forces reproduces nanocylinder drag. | Independent molecular simulations and force data. |
-
-**Application in biomechanics · Passive prosthetic feet**
-
-Dr Ransing aims to resume work with **[Ben Morgan](https://cronfa.swan.ac.uk/Record/cronfa62297)** on how foot stiffness affects loading as people start and stop walking. The group seeks gait laboratories to compare predicted and measured ground reaction forces using Morgan’s adjustable prosthetic foot.
-
-<details>
-<summary>Earlier work on gait and prosthetic foot design</summary>
-
-**[Pooya Mahmoodi](https://doi.org/10.1177/0954406216643110)** studied foot roll-over and ground reaction forces. **[William Charles](https://cronfa.swan.ac.uk/Record/cronfa31527)**, Mahmoodi and colleagues examined the stability of bipedal walking. **[Turki Al Qalmas](https://www.swansea.ac.uk/press-office/news-events/news/2022/09/experts-share-high-tech-ideas-for-improving-experiences-of-amputees.php)** analysed gait loads and optimised stiffness in simulations. Ben Morgan developed an experimental prosthetic foot with interchangeable springs.
-
-</details>
+| **Prosthetic feet** · Compare predicted and measured ground reaction forces as people start and stop walking. | Gait laboratories able to test Morgan’s adjustable foot at different stiffness settings. |
 
 ## Research software
 
